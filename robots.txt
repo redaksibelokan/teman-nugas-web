@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redaksibelokan.github.io/teman-nugas-web/sitemap.xml

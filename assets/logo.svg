@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+<title id="title">Teman Nugas</title><desc id="desc">Logo Teman Nugas dengan topi wisuda, dua figur mahasiswa, dan buku terbuka</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8c84d"/><stop offset="1" stop-color="#e59a19"/></linearGradient></defs>
+<path d="M111 177C126 89 213 38 300 39c90 0 167 53 190 132" fill="none" stroke="#102b50" stroke-width="13" stroke-linecap="round"/>
+<path d="M493 161c14 62-11 112-53 143" fill="none" stroke="url(#gold)" stroke-width="13" stroke-linecap="round"/>
+<path d="M134 192c-11 57 10 103 51 131" fill="none" stroke="#102b50" stroke-width="9" stroke-linecap="round"/>
+<path d="M176 75 302 29l125 46-125 48z" fill="#102b50" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+<path d="M427 76v42" stroke="#e6a821" stroke-width="7" stroke-linecap="round"/><circle cx="427" cy="124" r="8" fill="#e6a821"/>
+<circle cx="245" cy="151" r="37" fill="#102b50"/><circle cx="350" cy="145" r="40" fill="url(#gold)"/>
+<path d="M174 246c3-43 30-67 70-67 41 0 66 25 71 68l-29 23H202z" fill="#102b50"/>
+<path d="M315 240c4-39 30-65 71-65 41 0 68 26 72 65l-31 30H345z" fill="url(#gold)"/>
+<path d="M166 278c43-18 88-18 135 1l-2 37c-45-17-87-18-130-1z" fill="#102b50"/>
+<path d="M301 279c44-19 91-18 135 0l-2 36c-43-17-87-17-132 1z" fill="url(#gold)"/>
+<path d="M165 293c47-17 91-17 137 1v53c-49-18-92-18-137 0z" fill="#fff" stroke="#102b50" stroke-width="9" stroke-linejoin="round"/>
+<path d="M302 294c47-18 92-18 137-1v54c-44-18-88-18-137 0z" fill="#fff" stroke="#102b50" stroke-width="9" stroke-linejoin="round"/>
+<path d="M302 296v50M181 309c35-10 68-10 103 2M321 311c35-12 69-12 103-2" fill="none" stroke="#102b50" stroke-width="5" stroke-linecap="round"/>
+<text x="300" y="387" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="60" font-weight="800" letter-spacing="-2"><tspan fill="#102b50">Teman </tspan><tspan fill="#e6a821">Nugas</tspan></text>
+</svg>
